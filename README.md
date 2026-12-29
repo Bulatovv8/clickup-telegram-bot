@@ -1,5 +1,7 @@
 # ClickUp → Telegram Bot
 
+[![CI](https://github.com/Bulatovv8/clickup-telegram-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/Bulatovv8/clickup-telegram-bot/actions/workflows/ci.yml)
+
 Бот отслеживает события в ClickUp и отправляет уведомления по **важным задачам** в Telegram-чаты.
 
 ---
